@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CV - Especialista en Ciberseguridad</title>
+    <style>
+        body, html {
+            margin: 0;
+            padding: 0;
+            height: 100%;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f4f4f9;
+            display: flex;
+            flex-direction: column;
+        }
+        header {
+            background-color: #1a237e;
+            color: white;
+            padding: 15px 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        .btn-download {
+            background-color: #ffffff;
+            color: #1a237e;
+            padding: 10px 20px;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+            transition: background 0.3s;
+        }
+        .btn-download:hover {
+            background-color: #e0e0e0;
+        }
+        .pdf-container {
+            flex-grow: 1;
+            border: none;
+            width: 100%;
+        }
+        @media (max-width: 600px) {
+            header { flex-direction: column; gap: 10px; text-align: center; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div>
+            <strong style="font-size: 1.2em;">Curriculum Vitae</strong>
+        </div>
+        <a href="CV_Ciberseguridad.pdf" download class="btn-download">Descargar PDF</a>
+    </header>
+
+    <iframe src="CV_Ciberseguridad.pdf" class="pdf-container">
+        <p>Tu navegador no admite la visualización de PDFs. 
+           <a href="CV_Ciberseguridad.pdf">Haz clic aquí para descargarlo.</a>
+        </p>
+    </iframe>
+
+</body>
+</html>
